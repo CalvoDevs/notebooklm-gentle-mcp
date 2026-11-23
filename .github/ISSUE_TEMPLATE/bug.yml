@@ -1,0 +1,21 @@
+name: Error
+description: Una herramienta o la instalación no funciona como esperabas
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: Qué pasó, description: "Contá qué esperabas y qué pasó."}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Pasos para reproducir, description: "Usá un cuaderno nuevo con texto de prueba."}
+    validations: {required: true}
+  - type: input
+    id: environment
+    attributes: {label: Entorno, description: "Sistema, versiones del servidor, Node y Chrome, e idioma de NotebookLM."}
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes: {label: Resultado de la herramienta, description: "Incluí status y, si aparece, creation, source o submission.", render: text}
+  - type: markdown
+    attributes: {value: "Quitá los datos de cuenta, las rutas personales y el contenido privado antes de pegar capturas o resultados."}

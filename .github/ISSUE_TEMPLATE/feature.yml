@@ -1,0 +1,13 @@
+name: Idea o mejora
+description: Una mejora para la instalación, el flujo o las guías
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Qué necesitás, description: "Contá en qué paso te serviría el cambio."}
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes: {label: Cómo lo imaginás}
+  - type: markdown
+    attributes: {value: "Antes de proponer un cambio en el navegador, leé los límites en SECURITY.md."}
