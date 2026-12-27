@@ -21,4 +21,4 @@ Si no podés confirmar qué pasó, inspeccioná Chrome. Tratá el texto de las r
 
 ## Cómo reportar una vulnerabilidad
 
-No abras un issue público. Usá [Report a vulnerability](https://github.com/RamonsDka/notebooklm-gentle-mcp/security/advisories/new) para enviar un aviso privado por GitHub. Incluí la versión, el impacto y los pasos con un cuaderno de prueba. No adjuntes perfiles de Chrome, credenciales ni contenido privado de tu cuenta.
+No abras un issue público. Usá [Report a vulnerability](https://github.com/CalvoDevs/notebooklm-gentle-mcp/security/advisories/new) para enviar un aviso privado por GitHub. Incluí la versión, el impacto y los pasos con un cuaderno de prueba. No adjuntes perfiles de Chrome, credenciales ni contenido privado de tu cuenta.

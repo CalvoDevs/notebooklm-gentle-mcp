@@ -9,7 +9,7 @@ Abrí un issue antes de un cambio grande para acordar el enfoque. Mantené los [
 Usá Node 22 o 24 para las pruebas, las dos versiones de la matriz de CI.
 
 ```sh
-git clone https://github.com/RamonsDka/notebooklm-gentle-mcp.git
+git clone https://github.com/CalvoDevs/notebooklm-gentle-mcp.git
 cd notebooklm-gentle-mcp
 npm ci
 ```

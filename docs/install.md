@@ -3,7 +3,7 @@
 Necesitás Git, npm, Node 20 o más reciente y Chrome con sandbox. La prueba con NotebookLM se hizo en Pop!_OS con COSMIC, Chrome Flatpak 156 y Node 24. Para correr las pruebas del repo necesitás Node 22 o 24.
 
 ```sh
-git clone https://github.com/RamonsDka/notebooklm-gentle-mcp.git
+git clone https://github.com/CalvoDevs/notebooklm-gentle-mcp.git
 cd notebooklm-gentle-mcp
 npm ci
 npm run build

@@ -18,5 +18,5 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 - Prueba con NotebookLM solo en Pop!_OS con COSMIC, Chrome Flatpak 156 y Node 24, con la interfaz en español (`es-DO`) y en inglés.
 - Si Google cambia los controles de la página, el flujo puede detenerse sin confirmar la acción. Consultá [Solución de problemas](docs/troubleshooting.md).
 
-[Sin publicar]: https://github.com/RamonsDka/notebooklm-gentle-mcp/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/RamonsDka/notebooklm-gentle-mcp/releases/tag/v0.1.0
+[Sin publicar]: https://github.com/CalvoDevs/notebooklm-gentle-mcp/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/CalvoDevs/notebooklm-gentle-mcp/releases/tag/v0.1.0
