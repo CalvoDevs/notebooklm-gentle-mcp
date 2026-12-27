@@ -209,7 +209,7 @@ Las dos capturas se tomaron en la cuenta del autor con cuadernos de prueba. Los 
 <a name="licencia"></a>
 <h2 align="center">Licencia</h2>
 
-[MIT](LICENSE). Copyright (c) 2026 RamonsDka y Copyright (c) 2025 Please Prompto!.
+[MIT](LICENSE). Copyright (c) 2026 CalvoDev y Copyright (c) 2025 Please Prompto!.
 
 <a name="comunidad"></a>
 <h2 align="center">Comunidad</h2>
