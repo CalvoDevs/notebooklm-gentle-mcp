@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "De Gentle Shell a NotebookLM",
+    "output": "flow.html",
+    "locale": "es",
+    "animation": "none",
+    "feedback_links": false,
+    "quality_profile": "standard",
+    "legend": { "mode": "hidden" }
+  },
+  "lanes": [
+    { "id": "cliente", "label": "Cliente" },
+    { "id": "chrome", "label": "Chrome visible" },
+    { "id": "notebook", "label": "NotebookLM" }
+  ],
+  "nodes": [
+    { "id": "gentle", "lane": "cliente", "col": 0, "type": "frontend", "label": "Gentle Shell", "width": 148 },
+    { "id": "stdio", "lane": "cliente", "col": 1, "type": "frontend", "label": "MCP por stdio", "width": 148 },
+    { "id": "perfil", "lane": "chrome", "col": 1, "type": "frontend", "label": "Perfil dedicado", "width": 148 },
+    { "id": "login", "lane": "chrome", "col": 0, "type": "security", "label": "Sesión manual", "width": 148 },
+    { "id": "create", "lane": "notebook", "col": 0, "type": "frontend", "label": "Crear cuaderno", "width": 148 },
+    { "id": "ask", "lane": "notebook", "col": 1, "type": "backend", "label": "Preguntar ahí", "width": 148 }
+  ],
+  "edges": [
+    { "from": "gentle", "to": "stdio", "role": "main" },
+    { "from": "stdio", "to": "perfil", "role": "main", "fromSide": "bottom", "toSide": "top" },
+    { "from": "perfil", "to": "login", "role": "main", "fromSide": "left", "toSide": "right" },
+    { "from": "login", "to": "create", "role": "main", "fromSide": "bottom", "toSide": "top" },
+    { "from": "create", "to": "ask", "role": "main" }
+  ]
+}
