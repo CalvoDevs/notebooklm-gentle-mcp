@@ -19,6 +19,8 @@ npm ci
 | Tipos de TypeScript | `npm run check` |
 | Compilación y pruebas | `npm test` |
 
+Para `npm run check` necesitás Bun 1.5 o posterior. Para instalar y ejecutar el servidor, alcanza con Node.
+
 Las pruebas no necesitan Chrome ni una cuenta de Google. Si corregís un comportamiento, agregá primero una prueba que reproduzca el fallo. Si cambiás argumentos o resultados, actualizá también la [guía de uso](docs/usage.md).
 
 ## Capturas y pruebas con NotebookLM
