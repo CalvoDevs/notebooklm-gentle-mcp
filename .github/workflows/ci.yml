@@ -16,6 +16,10 @@ jobs:
           node-version: ${{ matrix.node }}
       - name: Instalar dependencias
         run: npm ci
+      - name: Configurar Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.5.0
       - name: Verificar tipos
         run: npm run check
       - name: Ejecutar pruebas
